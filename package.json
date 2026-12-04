@@ -46,6 +46,9 @@
     },
     "eslint-plugin-import-x": {
       "minimatch": "^11.0.1"
+    },
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.1.2"
     }
   },
   "devDependencies": {
