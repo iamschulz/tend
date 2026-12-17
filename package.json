@@ -42,10 +42,13 @@
       "h3": "^2.0.1-rc.32"
     },
     "readdir-glob": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.10"
+    },
+    "glob": {
+      "minimatch": "^11.0.10"
     },
     "eslint-plugin-import-x": {
-      "minimatch": "^11.0.1"
+      "minimatch": "^11.0.10"
     },
     "@mapbox/node-pre-gyp": {
       "tar": "^8.1.2"
